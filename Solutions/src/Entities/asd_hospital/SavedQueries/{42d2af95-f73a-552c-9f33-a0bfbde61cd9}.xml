@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{42d2af95-f73a-552c-9f33-a0bfbde61cd9}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="asd_name" select="1" icon="1" preview="1"><row name="result" id="asd_hospitalid">
+      <cell name="asd_name" width="200" /><cell name="asd_address" width="300" /><cell name="asd_phone" width="150" /><cell name="asd_contact" width="150" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="asd_hospital">
+      <attribute name="asd_hospitalid" /><attribute name="asd_name" /><attribute name="asd_address" /><attribute name="asd_phone" /><attribute name="asd_contact" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="アクティブなHospitals" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>

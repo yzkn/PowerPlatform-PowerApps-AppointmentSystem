@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>asd_appointments_9f480</Name>
+  <AppVersion>2021-12-15T11:42:30Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.21115.25.0</CreatedByClientVersion>
+  <MinClientVersion>3.21115.25.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"640","primaryDeviceHeight":"1136","sienaVersion":"96d78e63-96c1-4397-8d03-18fbcba07618","deviceCapabilities":"webcam","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Phone","publisherVersion":"3.21115.25","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(255, 192, 203, 1)</BackgroundColor>
+  <DisplayName>Appointments</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"Appointments":{"entitySetName":"asd_appointments","logicalName":"asd_appointment"},"Doctors":{"entitySetName":"asd_doctors","logicalName":"asd_doctor"},"Patients":{"entitySetName":"asd_patients","logicalName":"asd_patient"},"Hospitals":{"entitySetName":"asd_hospitals","logicalName":"asd_hospital"}},"components":[]}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"asd_appointment","componenttype":1},{"logicalname":"asd_doctor","componenttype":1},{"logicalname":"asd_patient","componenttype":1},{"logicalname":"asd_hospital","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/asd_appointments_9f480_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/asd_appointments_9f480_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

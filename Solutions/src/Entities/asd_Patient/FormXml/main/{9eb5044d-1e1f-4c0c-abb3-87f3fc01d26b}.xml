@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{9eb5044d-1e1f-4c0c-abb3-87f3fc01d26b}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{d6bdec2f-f1d9-413b-9c39-c729b4749d1e}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{8ebc89f1-713a-4c5c-acbb-aaf31f7e11b7}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{5d5903fc-e83e-4dc6-9b8e-762dfb1bcd0e}">
+                        <labels>
+                          <label description="ID" languagecode="1041" />
+                        </labels>
+                        <control id="asd_id" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="asd_id" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1d3ae237-c1c0-475c-a277-6f3f09f78b81}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Surname" languagecode="1041" />
+                        </labels>
+                        <control id="asd_sirname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="asd_sirname" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1396a101-d91e-43f7-a7ae-d0b5838eea89}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="GivenName" languagecode="1041" />
+                        </labels>
+                        <control id="asd_givenname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="asd_givenname" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1205f584-5ff1-4c09-87d7-07c07a096cbd}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="PhoneNumber" languagecode="1041" />
+                        </labels>
+                        <control id="asd_phonenumber" classid="{8C10015A-B339-4982-9474-A95FE05631A5}" datafieldname="asd_phonenumber" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9ed0156b-9823-411c-9dc2-4fb949ea3bc3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Note" languagecode="1041" />
+                        </labels>
+                        <control id="asd_note" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="asd_note" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{cc699f0d-6ee0-42ad-99cd-d4162c896742}" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{afc30887-0bde-4401-baab-182cc0499e05}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{cedd27ef-6a4e-45c7-9aa0-f06199aa0f37}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{1f973b3f-f6b4-4a00-af43-0ee9d7687783}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{bcb14cf5-8709-4788-a705-89ed907d7a74}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{2755cc4f-cf13-4232-9b27-70e666783a4c}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{e4ced321-9516-4d07-91fc-78d0443a3ef3}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{a7042608-7db7-4087-92fb-f28bd0ce2e5d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{bb360ca3-0c23-42af-bfa0-9430a44c849d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
