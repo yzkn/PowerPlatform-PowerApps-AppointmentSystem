@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_asd_appointment" />
+  <EntityRelationship Name="business_unit_asd_doctor" />
+  <EntityRelationship Name="business_unit_asd_patient" />
+  <EntityRelationship Name="lk_asd_appointment_createdby" />
+  <EntityRelationship Name="lk_asd_appointment_modifiedby" />
+  <EntityRelationship Name="lk_asd_doctor_createdby" />
+  <EntityRelationship Name="lk_asd_doctor_modifiedby" />
+  <EntityRelationship Name="lk_asd_patient_createdby" />
+  <EntityRelationship Name="lk_asd_patient_modifiedby" />
+  <EntityRelationship Name="owner_asd_appointment" />
+  <EntityRelationship Name="owner_asd_doctor" />
+  <EntityRelationship Name="owner_asd_patient" />
+  <EntityRelationship Name="team_asd_appointment" />
+  <EntityRelationship Name="team_asd_doctor" />
+  <EntityRelationship Name="team_asd_patient" />
+  <EntityRelationship Name="user_asd_appointment" />
+  <EntityRelationship Name="user_asd_doctor" />
+  <EntityRelationship Name="user_asd_patient" />
+  <EntityRelationship Name="asd_appointment_asd_doctorref_asd_doctor" />
+  <EntityRelationship Name="asd_appointment_asd_patientref_asd_patient" />
+</EntityRelationships>

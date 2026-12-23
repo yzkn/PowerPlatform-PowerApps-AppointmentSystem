@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{5e68ab40-f90f-4af2-b025-d1c3d8985fb3}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{b010a97e-6b6e-46fa-b10b-4f08376c3a55}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{ae325f6f-d622-42c2-96ef-9a7a95eef67d}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{3cc0057f-02be-4745-8513-fce0f07d07f3}">
+                        <labels>
+                          <label description="ID" languagecode="1041" />
+                        </labels>
+                        <control id="asd_id" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="asd_id" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{425f2617-0529-4f0b-bdbd-911f0f8532c3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="DoctorID" languagecode="1041" />
+                        </labels>
+                        <control id="asd_doctorid" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="asd_doctorid" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e2b5c93e-aa2f-4611-807c-8a131db7372c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="PatientID" languagecode="1041" />
+                        </labels>
+                        <control id="asd_patientid" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="asd_patientid" disabled="false" />
+                      </cell>
+                    </row>
+                  <row>
+                    <cell id="{239db5c4-42b5-57f8-a3d9-62987d09fb09}" locklevel="0" colspan="1" rowspan="1">
+                      <labels><label description="担当医" languagecode="1041" /></labels>
+                      <control id="asd_doctorref" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="asd_doctorref" disabled="false" />
+                    </cell>
+                  </row>
+                  <row>
+                    <cell id="{18d8d0f6-a733-5ef9-a461-159494fe596f}" locklevel="0" colspan="1" rowspan="1">
+                      <labels><label description="患者" languagecode="1041" /></labels>
+                      <control id="asd_patientref" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="asd_patientref" disabled="false" />
+                    </cell>
+                  </row>
+                  <row>
+                    <cell id="{fe8eec7e-072f-558b-9747-56807d14c822}" locklevel="0" colspan="1" rowspan="1">
+                      <labels><label description="予約の状況" languagecode="1041" /></labels>
+                      <control id="asd_progress" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="asd_progress" disabled="false" />
+                    </cell>
+                  </row>
+                    <row>
+                      <cell id="{004cf110-c48b-4473-8ff1-34f06f49fe45}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="StartTime" languagecode="1041" />
+                        </labels>
+                        <control id="asd_starttime" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="asd_starttime" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1d5f2844-0b17-4b2c-a166-20d0c21a61f8}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="EndTime" languagecode="1041" />
+                        </labels>
+                        <control id="asd_endtime" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="asd_endtime" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{cf21e60a-c064-4af6-aec2-6dbeb40c3b2a}" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2ec72dbd-2c68-46a9-8932-74ac240fc3bb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="IsAccepted" languagecode="1041" />
+                        </labels>
+                        <control id="asd_isaccepted" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="asd_isaccepted" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{dbbbc668-e90f-45e5-b302-95b34a4af790}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{5e8f539c-ec16-47b3-b91c-2c5f9522a5ac}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{94e83c35-0552-4d70-8e2c-b5ea81bf977e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{e00e5133-a411-41f9-89aa-51901d902c88}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{e498948e-b49c-4fc6-b80a-eb546a126d5e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{012ff480-0f15-44d0-b2ad-e9419bdc2efb}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{89cb50fa-c67d-422a-b661-c7888177f2e0}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{356692fc-7f16-40e6-8e37-f66a72b0c412}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
